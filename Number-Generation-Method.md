@@ -20,7 +20,7 @@ The constructor takes a Card object as a parameter for later use
 
 # `nextNumber()` Method 
 
-The next number is generated and saved in the currentNumber variable for later use.
+The next number is generated and saved in the `currentNumber` variable for later use. The bound of 75 is used because of the highest number on a standard BING board is 75.
 
 `int currentNumber = ballPicker.nextInt(75);`
 
