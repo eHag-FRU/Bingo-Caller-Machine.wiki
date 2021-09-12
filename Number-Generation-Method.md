@@ -1,12 +1,15 @@
 To generate the numbers I decided to use the Random class. To hold all of the previously generated numbers I decided to go with an ArrayList which contains integers. The constructor takes a Card object as a parameter for later use.
 
-`   public Caller(CallerCard card) {
+`   
+public Caller(CallerCard card) {
         this.card = card;
 
         ballPicker = new Random();
 
         alreadyCalled = new ArrayList();
-    }`
+    }
+
+`
 
 From there a `nextNumber()` method exists to generate the next number to be called out.
 
