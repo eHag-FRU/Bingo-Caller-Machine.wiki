@@ -1,3 +1,5 @@
+#Variables
+
 To generate the numbers I decided to use the Random class. 
 
 `ballPicker = new Random();`
@@ -11,6 +13,7 @@ To hold all of the previously generated numbers I decided to go with an ArrayLis
 The constructor takes a Card object as a parameter for later use
 
 `this.card = card;`
+
 
 
 # `nextNumber()` Method 
