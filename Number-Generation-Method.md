@@ -1,4 +1,4 @@
-#Variables
+# Variables
 
 To generate the numbers I decided to use the Random class. 
 
@@ -14,6 +14,8 @@ The constructor takes a Card object as a parameter for later use
 
 `this.card = card;`
 
+
+***
 
 
 # `nextNumber()` Method 
