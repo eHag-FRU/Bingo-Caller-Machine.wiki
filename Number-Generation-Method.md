@@ -1,4 +1,20 @@
-# Variables
+# Discription
+This class "picks" (generates) the next number to be called.
+
+
+***
+
+
+# Consturucture
+
+The constructor takes a `CallerCard` object as a parameter for later use.
+
+` public Caller(CallerCard card)`
+
+***
+
+
+# Variables 
 
 To generate the numbers I decided to use the Random class. 
 
@@ -16,6 +32,8 @@ The constructor takes a Card object as a parameter for later use
 
 
 ***
+
+
 
 
 # `nextNumber()` Method 
